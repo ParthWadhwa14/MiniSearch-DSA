@@ -1,0 +1,5 @@
+Graph algorithms are important in computer science and engineering.
+Breadth first search uses a queue to explore a graph level by level.
+Depth first search uses recursion or a stack to explore paths deeply.
+Dijkstra algorithm finds the shortest path in a weighted graph with non negative edges.
+Graphs can represent maps, social networks, dependencies, and communication systems.

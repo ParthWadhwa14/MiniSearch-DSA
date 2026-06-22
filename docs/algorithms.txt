@@ -1,0 +1,5 @@
+Algorithms are step by step procedures for solving computational problems.
+Binary search is an efficient algorithm for finding an element in a sorted array.
+Dynamic programming solves problems by storing answers to overlapping subproblems.
+A good algorithm uses suitable data structures such as arrays, stacks, queues, trees, heaps, and graphs.
+Algorithm analysis studies time complexity and space complexity.

@@ -1,0 +1,5 @@
+Operating systems use scheduling algorithms to manage processes.
+A scheduler may use a queue, priority queue, or heap to decide which process runs next.
+File systems use trees and indexes to organize data efficiently.
+Search engines use inverted indexes to find documents quickly.
+Caching improves performance by storing frequently accessed data.

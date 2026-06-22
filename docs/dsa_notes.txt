@@ -1,0 +1,5 @@
+Data structures and algorithms form the foundation of efficient programming.
+A trie is useful for autocomplete, dictionary lookup, and prefix search.
+A heap is useful for priority queues and top k ranking problems.
+Hash maps provide fast average case lookup for keys.
+Levenshtein distance is a dynamic programming method for spell correction.
